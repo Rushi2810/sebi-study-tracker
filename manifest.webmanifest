@@ -2,7 +2,7 @@
   "id": "./",
   "name": "SEBI Grade A IT Study Tracker",
   "short_name": "SEBI Tracker",
-  "description": "Offline-first SEBI Grade A IT preparation and backup workspace.",
+  "description": "Offline-first SEBI IT preparation, Exam Intelligence, adaptive learning and dated backups.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
